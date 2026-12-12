@@ -1,6 +1,7 @@
 {
   "name": "token-saver-he",
   "version": "4.0.3",
+  "license": "UNLICENSED",
   "private": true,
   "scripts": {
     "test": "playwright test"
